@@ -100,9 +100,9 @@ var win = gui.Window.get();
 // 显示窗口
 win.show();
 // 最大化窗口
-Window.maximize()
+Window.maximize();
 // 最小化窗口
-win.minimize()
+win.minimize();
 // 关闭窗口
 win.close();
 ```
