@@ -1,4 +1,3 @@
-
 ## 目录
 1. **前戏**
   * node-webkit 下载
@@ -200,3 +199,5 @@ nwsnapshot --extra_code source.js snapshot.bin
 #### 扩展阅读
 我们5分钟的教程（……），即将结束了。相信你如果坚持看完，就能理解大标题停留在 `饥渴难耐` 的用意。这个简短的介绍里有很多东西没有提到，如果感兴趣你一定会自己去了解更多。这里附上一些其他的有趣的扩展阅读，例如：
 [Node.js C++ addon编写实战](http://deadhorse.me/nodejs/2012/10/08/c_addon_in_nodejs_node_gyp.html)
+
+最后，希望你能对这个有趣的世界感兴趣。
