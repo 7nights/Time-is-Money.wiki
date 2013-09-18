@@ -8,7 +8,7 @@
     * 自定义窗口外观
     * 控制窗口
   * dom 的变化
-  * 调用程序
+  * 调用其他程序
   * 打包和发布
 3. **饥渴难耐，想要更多**
   * 二进制化你的代码
@@ -100,7 +100,9 @@ var win = gui.Window.get();
 // 显示窗口
 win.show();
 // 最大化窗口
+Window.maximize()
 // 最小化窗口
+win.minimize()
 // 关闭窗口
 win.close();
 ```
@@ -121,7 +123,7 @@ files.append(f);
 document.getElementById('input0').files = files;
 ```
 
-#### 调用程序
+#### 调用其他程序
 既然我们获得了更强大的功能，我们就可以做更多的事情。
 Puzzle这个小程序需要实现这样一个功能，除了拼接图片以外，它还需要把这些新生成的图片转化成png8的格式。这个时候我们需要借助到其他的工具。在经过一番慵懒地Google之后，我决定使用
 **pngquant**
