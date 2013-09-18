@@ -140,6 +140,7 @@ Puzzle这个小程序需要实现这样一个功能：除了拼接图片以外�
 
 #### 打包和发布
 现在，我们终于可以发布我们的应用程序了。
+
 一切的一切都很简单，把你的应用程序压缩成一个zip文件（……请务必不要加密他），然后重命名把扩展名zip改成nw。
 如果你的环境变量里已经有了 node-webkit 的那个可执行程序，那么在控制台里输入类似下面的指令都是可以的:
 ```
@@ -164,6 +165,7 @@ copy /b nw.exe+app.nw app.exe
 ```
 除此之外一定记住，除了生成的这个app.exe，
 **你还需要一起附带一系列的插件。**
+
 在 windows 下，nw.pak以及icudt.dll是必须的。前者提供了重要的JavaScript库，后者提供了一些重要的网络库。带上 `ffmpegsumo.dll` 用来提供对 `<video>` 和 `<audio>` 标签的支持。
 
 `libEGL.dll` 以及 `libGLESv2.dll` 提供 WebGL 以及 GPU 加速的支持，你应该同样带上他们。带上`D3DCompiler_43.dll` 以及 `d3dx9_43.dll` 确保 WebGL 能在更多硬件上正常工作。
