@@ -1,1 +1,1 @@
-Welcome to the Time-is-Money wiki!
+参考右侧文章导航。
